@@ -133,17 +133,17 @@ PRODIGY_GA_03/
 
 # 👨‍💻 Developer
 
-**SaiKishore P**
+**Priyanka R**
 
 Information Science & Engineering Student
 
 Jain Institute of Technology, Davangere
 
 **GitHub:**  
-https://github.com/Saikishorep15
+https://github.com/priyapriyanka29
 
 **Repository:**  
-https://github.com/Saikishorep15/PRODIGY_GA_03
+https://github.com/priyapriyanka29/PRODIGY_GA_03
 
 ---
 
